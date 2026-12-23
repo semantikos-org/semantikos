@@ -1,0 +1,17 @@
+<component name="libraryTable">
+  <library name="31">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/data/31/su.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data/31/sl.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data/31/wn.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data/31/pm.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data/31/pb.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data/31/vn.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data/31/sn.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data/31/fn.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data/31/bnc.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

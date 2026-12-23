@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="sqlunet-oewn.db">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/base/db-oewn/sqlunet-oewn.db.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

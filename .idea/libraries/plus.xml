@@ -1,0 +1,17 @@
+<component name="libraryTable">
+  <library name="plus">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/data/plus/fn.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data/plus/wn.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data/plus/su.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data/plus/vn.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data/plus/bnc.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data/plus/sl.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data/plus/sn.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data/plus/pb.zip!/" />
+      <root url="jar://$PROJECT_DIR$/data/plus/pm.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

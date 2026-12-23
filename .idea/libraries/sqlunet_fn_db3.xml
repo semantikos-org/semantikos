@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="sqlunet-fn.db3">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/plus/db-fn/sqlunet-fn.db.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

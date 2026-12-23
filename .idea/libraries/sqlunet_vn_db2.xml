@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="sqlunet-vn.db2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/31/db-vn/sqlunet-vn.db.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

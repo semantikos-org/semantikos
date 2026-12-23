@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="all3">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/plus/all/sqlunet-fn.db.zip!/" />
+      <root url="jar://$PROJECT_DIR$/dist/plus/all/sqlunet.db.zip!/" />
+      <root url="jar://$PROJECT_DIR$/dist/plus/all/sqlunet-vn.db.zip!/" />
+      <root url="jar://$PROJECT_DIR$/dist/plus/all/sqlunet-sn.db.zip!/" />
+      <root url="jar://$PROJECT_DIR$/dist/plus/all/sqlunet-wn.db.zip!/" />
+      <root url="jar://$PROJECT_DIR$/dist/plus/all/sqlunet-oewn.db.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
