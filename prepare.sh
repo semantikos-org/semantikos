@@ -51,7 +51,7 @@ function tweak_script() {
 
 from_wn=/mnt/data/dev/oewn/dist/data/sql/
 
-from=..
+from=../sqlunet-builder
 from=$(readlink -m ${from})
 
 dir="data/${dataset}"
