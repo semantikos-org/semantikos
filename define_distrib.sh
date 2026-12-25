@@ -49,6 +49,7 @@ case "$1" in
         export suffix='-oewn'
         export module1='wn'
         export other_modules='bnc'
+        export xsql='sources'
         export drop_cols_from_tables='bnc_bncs#word bnc_convtasks#word bnc_imaginfs#word bnc_spwrs#word'
         export add_indexes='wn'
         export textsearch_keys="wn"
@@ -73,7 +74,7 @@ case "$1" in
         export other_modules='bnc sn'
         export xsql='sources'
         export drop_cols_from_tables="sn_syntagms#sensekey1 sn_syntagms#sensekey2 bnc_bncs#word bnc_convtasks#word bnc_imaginfs#word bnc_spwrs#word"
-        export add_indexes=''
+        export add_indexes='sn'
         export textsearch_keys="wn sn"
         export source_trim="name <> 'WordNet' AND name <> 'Open English Wordnet' AND name <> 'Open English Namenet' AND name <> 'SyntagNet' AND name <> 'BNC'"
          ;;
@@ -96,7 +97,7 @@ case "$1" in
         export xsql='sources'
         export add_indexes='fn'
         export textsearch_keys="fn fn2"
-        export add_indexes=''
+        export add_indexes='fn'
         export source_trim="name <> 'FrameNet'"
         ;;
 
