@@ -1,5 +1,6 @@
 #!/bin/bash
 # 06/09/2023
+#./_mymake.sh all --plus
 #./_mymake.sh xn --plus make initial
 #./_mymake.sh xn --plus make params
 

@@ -129,13 +129,13 @@ case "$from" in
                 sqlite3 "${dest_db}" 'VACUUM'
                 ;&
 
-       copy)    echo -e "${bY}${K}copy${Z}"
+        copy)    echo -e "${bY}${K}copy${Z}"
                 echo -e "${Y}C O P Y ${Z}"
                 echo -e "${bB}${W}${db} -> ${semantikos_db}${Z}"
                 cp "${dest_db}" "${dest_semantikos_db}"
                 ;&
 
-       indexes) echo -e "${Y}indexes${Z}"
+        indexes) echo -e "${Y}indexes${Z}"
                 echo -e "${Y}I N D E X E S${Z}"
                 unwanted_indexes=$(collect_indexes "${src_dir}")
                 for index in ${unwanted_indexes}; do
@@ -148,7 +148,7 @@ case "$from" in
                 done
                 ;&
 
-       columns) echo -e "${Y}columns${Z}"
+        columns) echo -e "${Y}columns${Z}"
                 echo -e "${Y}C O L U M N S${Z}"
                 for tc in ${drop_cols_from_tables}; do
                    IFS='#' read -ra table_column <<< "$tc";
@@ -159,7 +159,13 @@ case "$from" in
                 done
                 ;&
 
-       textsearch) echo -e "${Y}textsearch${Z}"
+        sources) echo -e "${Y}sources${Z}"
+                if [ -n "${source_trim}" ]; then
+                  sqlite3 "${dest_semantikos_db}" "DELETE FROM sources WHERE ${source_trim}"
+                fi
+                ;&
+
+        textsearch) echo -e "${Y}textsearch${Z}"
                 echo -e "${Y}A D D   T E X T S E A R C H   A N D    V I E W   I N   N O N - D I S T   D B${Z}"
                 for ts in ${textsearch_keys}; do
                     sqlite3 -init "sql/textsearch-${ts}-sqlite.sql" "${dest_semantikos_db}" .quit
@@ -167,19 +173,19 @@ case "$from" in
                 sqlite3 -init "sql/views-wn-sqlite.sql" "${dest_semantikos_db}" .quit
                 ;&
 
-       prepack) echo -e "${Y}prepack${Z}"
+        prepack) echo -e "${Y}prepack${Z}"
                 echo -e "${Y}V A C U U M ${Z}"
                 sqlite3 "${dest_semantikos_db}" 'VACUUM'
                 ;&
 
-       pack)    echo -e "${Y}pack${Z}"
+        pack)    echo -e "${Y}pack${Z}"
                 echo -e "${Y}P A C K${Z}"
                 pushd "${dest_dir}" > /dev/null || exit
                 zip -r "${semantikos_db}.zip" "${semantikos_db}"
                 popd > /dev/null || exit
                 ;&
 
-       md5size) echo -e "${Y}pack${Z}"
+        md5size) echo -e "${Y}pack${Z}"
                 echo -e "${Y}M D 5 / S I Z E${Z}"
                 pushd "${dest_dir}" > /dev/null
                   files="${semantikos_db} ${semantikos_db_zip}"
@@ -196,21 +202,21 @@ case "$from" in
                   echo -e "${Z}"
                 popd > /dev/null
                 ;&
-       final)
+        final)
                 pwd
                 if [ -e "${dest_db}" ]; then
                   mv "${dest_db}" dist/
                   fi
                 ;;
 
-       params) echo -e "${bY}${K}params${Z}"
+        params) echo -e "${bY}${K}params${Z}"
                  echo "params $1 $2 $3 $4"
                  ;&
 
-       dump) echo -e "${bY}${K}dump${Z}"
+        dump) echo -e "${bY}${K}dump${Z}"
                 dump
                 ;;
 
-       *) echo -e "${R}Illegal op '$from'${Z}"
+        *) echo -e "${R}Illegal op '$from'${Z}"
                 ;;
 esac
